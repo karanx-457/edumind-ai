@@ -6,3 +6,34 @@ __pycache__/
 *.pyc
 *.db
 *.sqlite3
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Backup and sample files
+*.bak
+sample.pdf
+
+# Generated audio
+*.mp3
+*.wav
+
+# IDE
+.vscode/
